@@ -1,0 +1,144 @@
+@charset "utf-8";
+/* CSS Document */
+*{
+	margin:0px;
+	padding: 0px;
+	border:0px;
+	
+}
+
+body{
+	background-color:rgba(160,117,74,1.00);
+	width: 900px;
+	margin: auto;
+}
+
+#contenedor{
+	width: 900px;
+	height: auto;
+	background-color: rgba(203,175,116,1.00);
+	margin:auto;
+}
+
+#encabezado{
+    height: 206px;
+    background-size: cover;
+    background-position: center;
+    box-sizing: border-box;
+    padding: 10px 20px;
+    background-image: url(Motivos-por-los-que-a-los-gatos-les-encantan-las-cajas.png);
+
+}
+
+#botonera{
+	height: 48.5px;
+	background-color: rgba(204,113,141,1.00);
+	margin: auto;
+}
+
+
+
+#botonera ul li{
+	width: 223px;
+    float: left;
+    list-style-type: none;
+    text-align: center;
+    line-height: 46px;
+    text-transform: uppercase;/*hace que se convierta el menu en mayuscula*/
+    border: 1px solid #F0A6FB;
+    margin-top: -0px;
+}
+
+#botonera ul li a{
+	font-family: "Gill Sans", "Gill Sans MT", "Myriad Pro";
+	font-size: 13px;
+	font-weight: 600;
+	color:white;
+	text-transform: uppercase;
+	text-decoration: none;
+	
+}
+
+#botonera ul li a:hover{
+	color: rgba(255,0,79,1.00);
+}
+
+
+
+#centro {
+    height: 500px;
+    background-color: rgba(233,136,243,1.00);
+}
+
+#pie{
+    height: 30px;
+    background: linear-gradient(to right,  rgba(128,3,7,1) 0%,rgba(206,22,32,1) 100%);
+    font-family: "Rancho", cursive;
+    color: rgba(255,255,255,1.00);
+    font-size: 18px;
+    font-weight: 600;
+	text-align: center;
+	line-height: 30px;
+}
+
+.cajas {
+    width:  250px;
+    height: 420px;
+    margin-top: 50px;
+	margin-left: 35px;
+    border: 1px black solid;
+    background-color: rgba(208,200,200,0.8);
+	float: left;
+	box-shadow:8px 6px 11px 9px rgba(0, 0, 0, 0.3);
+	transition: transform 0.1s ease;
+}
+
+.cajas img {
+	margin-left: 20px;
+	margin-top: 9px;
+	box-shadow: 3px 3px 3px rgba(0, 0, 0, 0.85);
+}
+
+.cajas:hover {
+	box-shadow: 6px 6px 11px 9px rgba(255, 0, 0, 0.3);
+	transform: scale(1.1);
+}
+
+.cajas h3 {
+	font-family: "Rancho", cursive;
+	color: red;
+	font-size: 24px;
+	text-align: center;
+	margin-top: 18px;
+	margin-bottom: 10px;
+	text-shadow: 2px 2px 3px rgba(0, 0, 0, 0.85);
+}
+
+.cajas p {
+    font-family: "Roboto", sans-serif;
+    font-size: 13px;
+    color: black;
+	margin-top: 30px;
+    line-height: 18px;
+	margin-left: 10px;
+	margin-right: 10px;
+}
+
+.clase_texto {
+	width: 550px;
+    height: 460px;
+    float: left;
+	margin-left: 28px;
+}
+
+.clase_imagen {
+	width: 290px;
+    height: 430px;
+    margin-top: -400px;
+    float: right;
+	margin-left: 300px;
+}
+
+.clase_imagen img {
+    border: 6px solid #000000;
+}
